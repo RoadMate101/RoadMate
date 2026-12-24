@@ -16,8 +16,7 @@
 /account                  /   301
 /profile                  /   301
 /pricing                  /   301
-/privacy                  /   301
 /terms                    /   301
 /refunds                  /   301
 /shipping                 /   301
-/privacy_policy/*         /   301
+/privacy_policy/*         /privacy   301

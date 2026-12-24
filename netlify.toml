@@ -59,10 +59,6 @@
   to = "/"
   status = 301
 [[redirects]]
-  from = "/privacy"
-  to = "/"
-  status = 301
-[[redirects]]
   from = "/terms"
   to = "/"
   status = 301
@@ -76,5 +72,5 @@
   status = 301
 [[redirects]]
   from = "/privacy_policy/*"
-  to = "/"
+  to = "/privacy.html"
   status = 301
