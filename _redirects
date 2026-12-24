@@ -6,6 +6,9 @@
 /wheelcareFranchise.html  /opportunity.html  301
 /career.html              /about.html        301
 
+# Short link for the FOFO franchise page (ads, WhatsApp)
+/fofo                     /franchise         301
+
 # No equivalent page yet -> homepage
 /app.html                 /   301
 /register                 /   301
